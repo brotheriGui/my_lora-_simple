@@ -1,0 +1,17 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.flashType": "UART",
+  "idf.portWin": "COM6",
+  "files.associations": {
+    "portable.h": "c",
+    "portmacro.h": "c",
+    "esp_mac.h": "c",
+    "queue.h": "c",
+    "string.h": "c",
+    "freertos.h": "c",
+    "cstdint": "c",
+    "app_lora.h": "c",
+    "my_config.h": "c",
+    "esp_log.h": "c"
+  }
+}

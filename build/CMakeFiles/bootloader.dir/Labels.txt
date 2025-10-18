@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/CMakeFiles/bootloader
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/CMakeFiles/bootloader.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/CMakeFiles/bootloader-complete.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Lora/lora_stm32_esp32/QF_LoRa/4 code/demo_tmp/my_lora _simple/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
